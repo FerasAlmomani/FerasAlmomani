@@ -25,7 +25,7 @@ I build production **Drupal 11** platforms for real businesses: custom PHP modul
 
 - **Software Engineer at Nerdberry:** full-stack Drupal 11 / PHP / JavaScript for Canadian, UK and Jordanian businesses. Projects include Eggstatic, The Backyard Smokehouse, Petra, The Bakers, FastLane Mechanics, Ektifa Academy and Hot HIIT Pilates.
 - I built **WAAD Leads**, a reusable Drupal module that sends Webform leads and job applications to a CRM by webhook, with duplicate protection and failure isolation.
-- **Analytics and growth engineering:** GTM, GA4 and Google Ads booking attribution across a 62-location network; LocalBusiness schema, sitemaps and LCP optimisation.
+- **CRM and growth engineering:** custom Perfex/CodeIgniter CRM modules and signed website-to-lead integrations; GTM, GA4 and Google Ads tracking, LocalBusiness schema, sitemaps and LCP optimisation.
 - **Native macOS tools** in Swift, listed below.
 
 ### Featured projects
