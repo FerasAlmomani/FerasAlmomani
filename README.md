@@ -35,6 +35,7 @@ I build production **Drupal 11** platforms for real businesses: custom PHP modul
 | --- | --- | --- |
 | [**Budgetly**](https://github.com/FerasAlmomani/budgetly) | Student finance PWA for Jordan: JOD budgets, subscription detection, simulated Open Finance linking, AI insights, EN/AR. [Live ↗](https://ferasalmomani.github.io/budgetly/) | React · TypeScript · Vitest |
 | [**Smart Greenhouse AI**](https://github.com/FerasAlmomani/smart-greenhouse-ai) | IoT greenhouse: ESP8266 sensors over MQTT, FastAPI backend, React dashboard, Gemini irrigation decisions (graduation project). [Demo ↗](https://ferasalmomani.github.io/smart-greenhouse-ai/) | ESP8266 · FastAPI · React |
+| [**Marina Guardian**](https://github.com/FerasAlmomani/marina-guardian) | NASA Space Apps 2023 Global Nominee: 3D globe of 24 waters with live USGS water quality, endangered species and how to protect them. [Live ↗](https://ferasalmomani.github.io/marina-guardian/) | three.js · globe.gl · Vite |
 | [**Trackrim**](https://github.com/FerasAlmomani/Trackrim) | Turns the edges of a MacBook trackpad into sliders for volume, brightness, keyboard light and video. [Website ↗](https://trackrim.netlify.app) | Swift · AppKit |
 | [**Portfolio**](https://github.com/FerasAlmomani/portfolio) | 3D scroll-driven portfolio, plus an ATS CV generated from the same data and refreshed daily | Three.js · GLSL · GSAP · Node |
 | **Marasim** | Arabic-first digital invitations studio (venture). [Live ↗](https://ferasalmomani.github.io/marasim-invitations/) | HTML · CSS · JS |
