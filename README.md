@@ -23,22 +23,25 @@ I build production **Drupal 11** platforms for real businesses: custom PHP modul
 
 ### What I'm working on
 
-- **Software Engineer at Nerdberry:** full-stack Drupal 11 / PHP / JavaScript for Canadian, UK and Jordanian businesses. Projects include Eggstatic, The Backyard Smokehouse, Petra, The Bakers, FastLane Mechanics, Ektifa Academy and Hot HIIT Pilates.
+- **Software Engineer at Nerdberry (Amman, on-site):** full-stack Drupal 11 / PHP / JavaScript for Canadian, UK and Jordanian businesses. These are company projects in private repositories, running on company servers. Projects include Eggstatic, The Backyard Smokehouse, Petra, The Bakers, FastLane Mechanics, Ektifa Academy and Hot HIIT Pilates.
 - I built **WAAD Leads**, a reusable Drupal module that sends Webform leads and job applications to a CRM by webhook, with duplicate protection and failure isolation.
 - **CRM and growth engineering:** custom Perfex/CodeIgniter CRM modules and signed website-to-lead integrations; GTM, GA4 and Google Ads tracking, LocalBusiness schema, sitemaps and LCP optimisation.
+- **AI-native engineering:** I'm an expert daily user of Claude Code, OpenAI Codex, Antigravity and Higgsfield, building agentic workflows, MCP tooling and LLM integrations.
 - **Native macOS tools** in Swift, listed below.
 
 ### Featured projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**Trackrim**](https://github.com/FerasAlmomani/Trackrim) | Turns the edges of a MacBook trackpad into sliders for volume, brightness, keyboard backlight and video. [Website ↗](https://trackrim.netlify.app) | Swift · AppKit |
-| [**ClipShelf**](https://github.com/FerasAlmomani/ClipShelf) | Local-first clipboard history with AES-256-GCM encryption and a Keychain-held key | Swift · CryptoKit |
+| [**Budgetly**](https://github.com/FerasAlmomani/budgetly) | Student finance PWA for Jordan: JOD budgets, subscription detection, simulated Open Finance linking, AI insights, EN/AR. [Live ↗](https://ferasalmomani.github.io/budgetly/) | React · TypeScript · Vitest |
+| [**Smart Greenhouse AI**](https://github.com/FerasAlmomani/smart-greenhouse-ai) | IoT greenhouse: ESP8266 sensors over MQTT, FastAPI backend, React dashboard, Gemini irrigation decisions (graduation project). [Demo ↗](https://ferasalmomani.github.io/smart-greenhouse-ai/) | ESP8266 · FastAPI · React |
+| [**Trackrim**](https://github.com/FerasAlmomani/Trackrim) | Turns the edges of a MacBook trackpad into sliders for volume, brightness, keyboard light and video. [Website ↗](https://trackrim.netlify.app) | Swift · AppKit |
 | [**Portfolio**](https://github.com/FerasAlmomani/portfolio) | 3D scroll-driven portfolio, plus an ATS CV generated from the same data and refreshed daily | Three.js · GLSL · GSAP · Node |
-| [**Local YouTube Viewer**](https://github.com/FerasAlmomani/local-youtube-viewer) | VS Code extension that plays YouTube in a native macOS WebKit window | Node.js · Swift |
-| [**Meeting Notes Assistant**](https://github.com/FerasAlmomani/meeting-notes-assistant) | Chrome extension that turns Google Meet captions into structured notes | JavaScript · MV3 |
+| **Marasim** | Arabic-first digital invitations studio (venture). [Live ↗](https://ferasalmomani.github.io/marasim-invitations/) | HTML · CSS · JS |
 
-**Earlier work:** Smart IoT greenhouse with AI irrigation control (graduation project, team lead) · Budgetly, an AI student-finance platform (FinTech Rally 2025) · Interactive 3D Orrery (NASA Space Apps Amman 2023, 🥉 3rd of 40 teams)
+**Products in private beta:** ClipShelf (encrypted clipboard history for macOS), Local YouTube Viewer (VS Code + native WebKit player), Meeting Notes Assistant (Chrome MV3).
+
+**Hackathons:** NASA Space Apps 2023, Global Nominee and 3rd of 40 teams in Amman (Marina Guardian) · FinTech Rally 2025, JoPACC (Budgetly) · NASA Space Apps 2024 (Orrery challenge) · IEEEXtreme 16.0
 
 ### Toolbox
 
@@ -59,6 +62,9 @@ I build production **Drupal 11** platforms for real businesses: custom PHP modul
 ![Google Analytics](https://img.shields.io/badge/GA4_/_GTM-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=openai&logoColor=white)
+![Higgsfield](https://img.shields.io/badge/Higgsfield_AI-111?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP_&_AI_agents-222?style=flat-square)
 
 ### Background
 
