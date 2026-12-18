@@ -1,21 +1,67 @@
-# 💫 About Me:
-Hi there, I'm Feras Almomani! 👋<br><br>Software Development Engineer | Full-Stack Developer | Tech Innovator<br>I am an innovative Computer Science graduate with a strong foundation in full-stack development, algorithms, and problem-solving. I am passionate about using technology to create impactful and sustainable solutions.<br>+2<br><br>🚀 About Me<br>🎓 Education: Recently earned my Bachelor's Degree in Computer Science from Yarmouk University (2021-2025).<br>🛠️ Current Projects: I am currently focusing on high-end web development, specifically converting complex Figma designs into professional WordPress websites using Elementor Pro.<br>🏆 Hackathon Success: Achieved 3rd place out of 40 teams at the NASA Space Apps Amman Hackathon (2023).<br>🌱 Interests: Enthusiastic about IoT, Cybersecurity awareness, and the integration of AI in modern web platforms.<br>+1<br><br>🛠️ Technical Toolkit<br><br>Languages: Java, Python, PHP, JavaScript, and HTML/CSS.<br>+3<br><br>Web & Frameworks: Full-stack web development, WordPress (Elementor Pro), and API integration.<br>+1<br><br>Core Skills: Data Structures, Algorithms, Object-Oriented Programming (OOP), and Databases.<br>+2<br><br>Tools: Git, GitHub, and Linux.<br>+1<br><br>📂 Featured Projects<br><br>Smart IoT-Based Greenhouse:<br>    Led a team to develop an IoT-based system for smart agriculture.<br>    Integrated sensors, AI-driven decision-making, and a web dashboard.<br><br>Budgetly - FinTech Rally Hackathon:<br>    Developed a smart financial platform for students.<br>    Integrated LLM-powered insights and bank account linking through APIs.<br><br>🏅 Leadership & Volunteering<br><br>Department Representative: Served as the primary liaison for Computer Science students at Yarmouk University.<br><br>IEEE Member: Organized technical workshops and community outreach programs with the IEEE Student Branch.<br><br>Cybersecurity Advocate: Led the social media team for the Digital Security Community (DSC-YU) to raise awareness.<br><br><br>Fun Fact: I am a PADI certified Open Water Diver 🌊.
+<a href="https://ferasalmomani.github.io/portfolio/"><img src="https://ferasalmomani.github.io/portfolio/assets/img/og.jpg" alt="Feras Almomani, Full-Stack Software Engineer" width="100%"></a>
 
+### Hi, I'm Feras. I'm a full-stack software engineer in Amman, Jordan.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.google.com/search?q=https://linkedin.com/in/feras-almomani) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ferasalmomani1@gmail.com) 
+I build production **Drupal 11** platforms for real businesses: custom PHP modules, CRM and webhook integrations, analytics and conversion tracking, technical SEO and Core Web Vitals. On the side, I ship native **macOS** apps in Swift.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=FerasAlmomani&theme=transparent&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=FerasAlmomani&theme=transparent&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=FerasAlmomani&theme=transparent&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<!--STATS-->
+| Merged PRs | Commits | Production codebases | Client sites live |
+| :---: | :---: | :---: | :---: |
+| **570+** | **2,441** | **28** | **16** |
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<sub>Most of this work lives in private client repositories, so it barely shows on the contribution graph. Updated automatically on 2026-12-18.</sub>
+<!--/STATS-->
+
+<p>
+  <a href="https://ferasalmomani.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-c8ff3d?style=for-the-badge&logo=googlechrome&logoColor=000" alt="Portfolio"></a>
+  <a href="https://ferasalmomani.github.io/portfolio/cv/Feras_Almomani_CV.pdf"><img src="https://img.shields.io/badge/Download_CV-111?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV"></a>
+  <a href="https://www.linkedin.com/in/feras-almomani"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:ferasalmomani1@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=FerasAlmomani&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### What I'm working on
+
+- **Software Engineer at Nerdberry:** full-stack Drupal 11 / PHP / JavaScript for Canadian, UK and Jordanian businesses. Projects include Eggstatic, The Backyard Smokehouse, Petra, The Bakers, FastLane Mechanics, Ektifa Academy and Hot HIIT Pilates.
+- I built **WAAD Leads**, a reusable Drupal module that sends Webform leads and job applications to a CRM by webhook, with duplicate protection and failure isolation.
+- **Analytics and growth engineering:** GTM, GA4 and Google Ads booking attribution across a 62-location network; LocalBusiness schema, sitemaps and LCP optimisation.
+- **Native macOS tools** in Swift, listed below.
+
+### Featured projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Trackrim**](https://github.com/FerasAlmomani/Trackrim) | Turns the edges of a MacBook trackpad into sliders for volume, brightness, keyboard backlight and video. [Website ↗](https://trackrim.netlify.app) | Swift · AppKit |
+| [**ClipShelf**](https://github.com/FerasAlmomani/ClipShelf) | Local-first clipboard history with AES-256-GCM encryption and a Keychain-held key | Swift · CryptoKit |
+| [**Portfolio**](https://github.com/FerasAlmomani/portfolio) | 3D scroll-driven portfolio, plus an ATS CV generated from the same data and refreshed daily | Three.js · GLSL · GSAP · Node |
+| [**Local YouTube Viewer**](https://github.com/FerasAlmomani/local-youtube-viewer) | VS Code extension that plays YouTube in a native macOS WebKit window | Node.js · Swift |
+| [**Meeting Notes Assistant**](https://github.com/FerasAlmomani/meeting-notes-assistant) | Chrome extension that turns Google Meet captions into structured notes | JavaScript · MV3 |
+
+**Earlier work:** Smart IoT greenhouse with AI irrigation control (graduation project, team lead) · Budgetly, an AI student-finance platform (FinTech Rally 2025) · Interactive 3D Orrery (NASA Space Apps Amman 2023, 🥉 3rd of 40 teams)
+
+### Toolbox
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Drupal](https://img.shields.io/badge/Drupal_11-0678BE?style=flat-square&logo=drupal&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Three.js](https://img.shields.io/badge/Three.js-000?style=flat-square&logo=threedotjs&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=000)
+![Google Analytics](https://img.shields.io/badge/GA4_/_GTM-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+
+### Background
+
+B.Sc. Computer Science, Yarmouk University (2025). I was CS department representative for 500+ students, an IEEE volunteer and social media lead for the Digital Security Community (DSC-YU). I'm also a PADI-certified open water diver 🌊
+
+**Open to full-time software engineering roles, remote or in Amman.**
