@@ -7,9 +7,9 @@ I build production **Drupal 11** platforms for real businesses: custom PHP modul
 <!--STATS-->
 | Merged PRs | Commits | Production codebases | Client sites live |
 | :---: | :---: | :---: | :---: |
-| **721+** | **3,047** | **29** | **23** |
+| **774+** | **3,164** | **34** | **23** |
 
-<sub>Most of this work lives in private client repositories, so it barely shows on the contribution graph. Updated automatically on 2026-12-30.</sub>
+<sub>Most of this work lives in private client repositories, so it barely shows on the contribution graph. Updated automatically on 2027-01-02.</sub>
 <!--/STATS-->
 
 <p>
